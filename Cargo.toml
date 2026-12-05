@@ -17,7 +17,7 @@ rust-version = "1.65"
 [features]
 default = ["threads", "std"]
 
-# libimagequant makes good use of multi-threading, so disabling threads has a significant performance peanalty
+# libimagequant makes good use of multi-threading, so disabling threads has a significant performance penalty
 threads = ["dep:rayon", "dep:thread_local", "std"]
 
 # supports up to 2048 colors for palettes, but NOT FOR REMAPPING
